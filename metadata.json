@@ -1,0 +1,5 @@
+{
+  "name": "AI Resume & Job Match Analyzer",
+  "description": "Upload your resume and a job description to get an AI-powered analysis. This app scores your compatibility, identifies skill gaps, and suggests improvements to help you land your next job.",
+  "requestFramePermissions": []
+}
